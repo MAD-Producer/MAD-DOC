@@ -49,12 +49,13 @@ Including a text in the archive does not make its conclusions established fact. 
 
 ## Japanese MAD Blog: Dennou Emaki Seisaku Iinkai {#dennouemaki}
 
-The personal blog of yuu926. MAD DOC covers 14 of the 15 articles in its “Column” category as original thematic summaries; *“Otaku no MAD Video” (Hajiou)* is not summarized for now. The “MAD Videos” and “How to Make MAD” categories are out of scope.
+The personal blog of yuu926. MAD DOC covers 14 of the 15 articles in its “Column” category as original thematic summaries; *“Otaku no MAD Video” (Hajiou)* is not summarized for now. The “MAD Videos” and “How to Make MAD” categories are out of scope. The book *MADの系譜*, which yuu926 co-edited, is also listed here.
 
 | Source | Verifiable information | Type / status |
 | --- | --- | --- |
 | [Dennou Emaki Seisaku Iinkai, “Column” category](https://dennouemaki.blog.jp/archives/cat_250334.html) | MAD genealogy, etymology, the Jūnishidan interview, media history, classification theory, and views on copyright; see [Dennou Emaki Column Summaries](/en/history/dennouemaki) | Community compilation / Personal view · 🟢 Accessible (some videos and PDF attachments missing) |
 | [MAD動画の創始者「企画グループ十二支団」（1985年）](https://dennouemaki.blog.jp/2020/04/25/mad%E5%8B%95%E7%94%BB%E3%81%AE%E5%89%B5%E5%A7%8B%E8%80%85%E3%80%8C%E4%BC%81%E7%94%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%8D%81%E4%BA%8C%E6%94%AF%E5%9B%A3%E3%80%8D%EF%BC%881985%E5%B9%B4%EF%BC%89/) | Interview with Jūnishidan leader tencho: activities from 1984 to 1989, the annual videos, and attendance figures; see [Origins](/en/history/dennouemaki/origins#junishidan) | Community compilation · 🟢 Accessible |
+| [MADの系譜（MAD動画・AMV・音MAD 50年の文化史）(Genealogy of AMV/MAD)](https://booth.pm/ja/items/9193525) | A Japanese-language book (A5, 216 pages) co-edited by yuu926 and published by the circle あにぱへ, released at C109 on 2026-12-30 and available for pre-order on BOOTH. The book page says it draws on interviews with creators of the time and surviving materials, and that its 18 chapters trace about 50 years of Japanese MAD and international AMV, from MAD tapes, tokusatsu parodies, and videotapes to Flash, YTPMV, otoMAD, edits, and AI MAD, with a timeline and a genealogy-chart PDF. Based on the book page as of 2026-12-13; the text itself has not been checked | Community compilation · ⚪ Not yet checked |
 
 ## MAD Producer Contest Articles {#contests}
 
@@ -256,7 +257,6 @@ At the time of verification, the [creator's space](https://space.bilibili.com/11
 | [AMV Japan: Animegraphy](https://amv-japan.org/column/animegraphy) | The animegraphy form and how it developed | Community compilation · 🟢 Accessible |
 | [AniPAFE past data](https://anipafe.hatenablog.com/archive/category/%E9%81%8E%E5%8E%BB%E3%83%87%E3%83%BC%E3%82%BF) | Archive of past rules and results for a Japanese AMV/MAD festival; useful for tracing changes in categories and events | Primary source · 🟢 Accessible |
 | [中川浩一「MADムービー」にみる映像制作文化の一考察](https://kusa.repo.nii.ac.jp/record/401/files/kk200813015019.pdf) | A 2007 Japanese research article examining MAD video culture through the works and production environment of its time; older, and best read alongside contemporaneous pages | Primary source · 🟢 Accessible |
-| [MADの系譜（MAD動画・AMV・音MAD 50年の文化史）(Genealogy of AMV/MAD)](https://booth.pm/ja/items/9193525) | A Japanese-language book (A5, 216 pages) by the circle あにぱへ, released at C109 on 2026-12-30 and available for pre-order on BOOTH. The book page says it draws on interviews with creators of the time and surviving materials, and that its 18 chapters trace about 50 years of Japanese MAD and international AMV, from MAD tapes, tokusatsu parodies, and videotapes to Flash, YTPMV, otoMAD, edits, and AI MAD, with a timeline and a genealogy-chart PDF. Based on the book page as of 2026-12-13; the text itself has not been checked | Community compilation · ⚪ Not yet checked |
 
 ## Western and International AMV Sources {#international}
 
