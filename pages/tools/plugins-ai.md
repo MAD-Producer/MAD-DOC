@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 插件与脚本
 description: MAD·AMV 常用 After Effects 插件（Particular、Sapphire、Mocha、Twixtor、Optical Flares 等）按需求分类，对应的原生替代方法、兼容性记录模板和工程归档注意事项。
+keywords: MAD 插件, AE 插件, After Effects 插件, Particular, Sapphire, Mocha, Twixtor, Optical Flares
 ---
 
 # MAD·AMV 插件与脚本

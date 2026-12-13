@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 术语表
 description: MAD·AMV 创作、比赛和社区常用词的简明解释：作品类型、风格标签、剪辑与合成技术、声音与 AI、MEP／IC 等合作与比赛用语，以及三剪、燃向、卡点等中文社区说法。
+keywords: MAD 术语, AMV 术语, MAD 术语表, MEP, IC, 三剪, 燃向, 卡点, 静止画 M@D, MAD 用语
 ---
 
 # MAD·AMV 术语表

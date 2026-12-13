@@ -1,6 +1,7 @@
 ---
 title: 素材与工程管理
 description: MAD·AMV 素材从哪里合法获取、MKV／HEVC／10-bit 导入失败怎么办、拆封装与转码与代理的区别、帧率与色彩注意事项，以及工程目录结构和素材清单模板。
+keywords: MAD 素材, AMV 素材, 素材管理, MKV, HEVC, 10-bit, 代理, 转码, 工程管理
 ---
 
 # 素材与工程管理

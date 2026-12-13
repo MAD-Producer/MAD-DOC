@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Creation Tools Overview
 description: What software you need to make MAD·AMV—a workflow map from source inspection, editing, compositing, and audio to export; three common setups (Adobe, DaVinci Resolve, free and open source); plus hardware and project-archiving tips.
+keywords: MAD software, AMV software, how to make MAD, AMV editing, After Effects, Premiere Pro, DaVinci Resolve, Blender
 ---
 
 # MAD·AMV Creation Tools Overview

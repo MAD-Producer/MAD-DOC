@@ -1,6 +1,7 @@
 ---
 title: What Are MAD and AMV?
 description: Definitions, origins, and differences between MAD and AMV. MAD comes from Japanese fan re-editing culture; AMV means Anime Music Video. The two overlap heavily and cannot be told apart by "still vs. animated" or "effects vs. no effects."
+keywords: MAD, AMV, what is MAD, what is AMV, MAD vs AMV, MAD·AMV, anime music video, fan editing
 ---
 
 # What Are MAD and AMV?

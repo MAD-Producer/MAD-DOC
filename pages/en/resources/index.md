@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Source Index
 description: An index of original MAD·AMV sources—Bilibili articles and videos, old MAD Tieba posts, Chinese and Japanese blogs, research papers, international AMV communities, AI tools and regulations, and official software documentation—each with a summary, source type, and link status.
+keywords: MAD sources, AMV sources, MAD references, MAD Tieba, Bilibili articles, AMV communities, source index
 ---
 
 # Source Index

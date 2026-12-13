@@ -1,6 +1,15 @@
 ---
 title: 分类、创作观与著作权（电脑绘卷专栏摘要）
 description: 一位日本 MAD 作者的理论：MAD 按文化圈、类型（2 系统 7 类）和 37 种编辑手法的分类，MAD 是否算创作，日本著作权非亲告罪化对 MAD 的影响，以及 MAD 社群的“新人类论”。
+keywords: MAD 分类论, MAD 编辑手法, MAD 著作权, 非亲告罪, MAD 创作观, 日本 MAD
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # 分类、创作观与著作权

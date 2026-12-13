@@ -1,6 +1,15 @@
 ---
 title: MAD 的起源、语源与十二支团（电脑绘卷专栏摘要）
 description: “MAD”一词从哪里来、第一部 MAD 视频是什么：日本 MAD 博客对十二支团团长 tencho 的采访摘要，涵盖 1973 年广播节目、1976 年「奇知害低符」、1978 年『NEW MAD TAPE』与 1985 年「十二支団ビデオ」。
+keywords: MAD 起源, MAD 语源, 十二支团, tencho, NEW MAD TAPE, 奇知害低符, 第一部 MAD
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # MAD 的起源、语源与十二支团

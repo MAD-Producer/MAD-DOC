@@ -1,6 +1,7 @@
 ---
 title: MAD 和 AMV 是什么
 description: MAD 与 AMV 的定义、来源和区别：MAD 源自日本同人再编辑文化，AMV 是 Anime Music Video，二者大面积重叠，不能用“静止／动态”或“有无特效”区分。
+keywords: MAD, AMV, MAD 是什么, AMV 是什么, MAD 和 AMV 的区别, MAD·AMV, Anime Music Video, 二次创作, 三剪
 ---
 
 # MAD 和 AMV 是什么

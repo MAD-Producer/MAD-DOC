@@ -1,6 +1,7 @@
 ---
 title: AI 辅助创作与 MAID
 description: AI 在 MAD·AMV 中能做什么、圈内和比赛怎么看：轻量辅助与生成内容的区别，抠图、声源分离、生成画面、角色声音克隆的工具与风险，发布说明写法，以及中国大陆 AI 内容标识规定与 MAID 概念。
+keywords: AI MAD, MAID, AI 辅助创作, AI 抠图, 声源分离, AI 配音, AI 生成内容标识, MAD 比赛 AI
 ---
 
 # AI 辅助创作与 MAID

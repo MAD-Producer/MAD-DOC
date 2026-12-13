@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 来源索引
 description: MAD·AMV 原始资料索引：B站专栏与视频、MAD吧旧帖、中日博客、学术论文、海外 AMV 社区、AI 工具与法规、软件官方文档，每条附摘要、资料性质与链接状态。
+keywords: MAD 资料, AMV 资料, MAD 来源, MAD吧, B站专栏, MAD 史料, AMV 社区, 来源索引
 ---
 
 # 来源索引

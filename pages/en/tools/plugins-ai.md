@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Plugins and Scripts
 description: Common After Effects plugins for MAD·AMV (Particular, Sapphire, Mocha, Twixtor, Optical Flares, and more) sorted by need, with built-in alternatives, a compatibility record template, and archiving notes.
+keywords: MAD plugins, AMV plugins, After Effects plugins, Particular, Sapphire, Mocha, Twixtor, Optical Flares
 ---
 
 # MAD·AMV Plugins and Scripts

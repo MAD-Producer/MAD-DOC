@@ -1,6 +1,7 @@
 ---
 title: Choosing MAD·AMV Software
 description: Features, intended users, and official links for Premiere Pro, DaVinci Resolve, Final Cut Pro, Kdenlive, VEGAS, After Effects, Fusion, Blender, and more, plus quick tables of image, audio, and encoding tools.
+keywords: MAD editing software, AMV editing software, Premiere Pro, After Effects, DaVinci Resolve, Final Cut Pro, Kdenlive, VEGAS, Blender
 ---
 
 # Choosing MAD·AMV Software

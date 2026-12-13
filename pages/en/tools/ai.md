@@ -1,6 +1,7 @@
 ---
 title: AI-Assisted Creation and MAID
 description: What AI can do in MAD·AMV and how the community and contests see it—light assistance versus generated content; tools and risks for cutouts, source separation, generated footage, and character voice cloning; how to write a disclosure; mainland China's AI labeling rules; and the MAID concept.
+keywords: AI MAD, MAID, AI-assisted creation, AI rotoscoping, source separation, voice cloning, AI content labeling
 ---
 
 # AI-Assisted Creation and MAID

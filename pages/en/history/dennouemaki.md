@@ -1,6 +1,15 @@
 ---
 title: Dennou Emaki Column Summaries
 description: English summaries of 14 Column articles from the Japanese MAD blog Dennou Emaki Seisaku Iinkai—where the word “MAD” came from, Jūnishidan’s 1985 first MAD video, media history from tape to Niconico, MAD classification theory, and views on copyright.
+keywords: Dennou Emaki, 電脳絵巻製作委員会, Japanese MAD, MAD origins, Jūnishidan, MAD history sources, yuu926
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # Dennou Emaki Column Summaries

@@ -2,6 +2,17 @@
 title: "Creative Class or Precarious Workers: Animation Recreators in China's Video Platform"
 date: 2025-02-15
 description: The authorized English dissertation on animation recreators and creative gig work on Bilibili
+keywords: MAD creators, animation recreators, gig economy, platform economy, creative industries, Bilibili, dissertation, University of Hong Kong
+seo:
+  type: ScholarlyArticle
+  original: en
+  author:
+    name: CHEN Huaisong
+    alternateName: 陈怀松
+    url: https://space.bilibili.com/31268435
+  sourceOrganization: The University of Hong Kong
+  dateCreated: "2024-07"
+  license: false
 ---
 
 # Creative Class or Precarious Workers: Animation Recreators in China's Video Platform

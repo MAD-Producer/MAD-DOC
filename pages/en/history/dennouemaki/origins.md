@@ -1,6 +1,15 @@
 ---
-title: Origins, Etymology, and Jūnishidan (Dennou Emaki Column Summaries)
+title: "Dennou Emaki: Origins, Etymology, and Jūnishidan"
 description: Where the word “MAD” came from and what the first MAD video was—summaries of a Japanese MAD blog’s interview with Jūnishidan leader tencho, covering a 1973 radio show, “奇知害低符” (1976), NEW MAD TAPE (1978), and the 1985 “Jūnishidan Video.”
+keywords: MAD origins, MAD etymology, Jūnishidan, tencho, NEW MAD TAPE, first MAD video
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # Origins, Etymology, and Jūnishidan

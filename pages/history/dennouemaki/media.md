@@ -1,6 +1,15 @@
 ---
 title: 媒体、流通与视频平台（电脑绘卷专栏摘要）
 description: 日本 MAD 的媒体变迁：1980 年代磁带、1990 年代 VHS、2000 年代 DVD、2010 年代视频网站；模拟时代的采集方法、作者对 Niconico 动画的分析，以及直播音频电平参考。
+keywords: MAD 媒体史, MAD 录像带, VHS, DVD, Niconico 动画, 模拟采集, 日本 MAD
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # 媒体、流通与视频平台

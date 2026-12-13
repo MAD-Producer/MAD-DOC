@@ -1,6 +1,12 @@
 ---
 title: 山外青山楼外楼（MAD史）
 description: 一份首发于 2010 年、修订于 2013 年的中文 MAD 社区历史资料存档，保留原文、参与者记录与图片
+keywords: MAD 史, MAD 历史, 山外青山楼外楼, darklore, MAD 社区, 台湾 MAD, 日本 MAD
+seo:
+  author:
+    name: darklore
+  dateCreated: "2010"
+  license: false
 ---
 
 # 山外青山楼外楼（MAD史）

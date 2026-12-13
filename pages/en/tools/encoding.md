@@ -1,6 +1,14 @@
 ---
 title: Video Fundamentals, Encoding, and Export
 description: A complete reference for exporting MAD·AMV and image quality—containers and codecs, color range and color spaces, frame rate and interlacing, rate control and CRF, masters and upload versions, audio loudness, common image defects, and a delivery checklist.
+keywords: MAD export, AMV export, video encoding, x264, CRF, color space, BT.709, frame rate, bitrate, VCB-Studio
+seo:
+  isBasedOn:
+    name: VCB-Studio public guides
+    url: https://guides.vcb-s.com/
+    author:
+      type: Organization
+      name: VCB-Studio
 ---
 
 # Video Fundamentals, Encoding, and Export
