@@ -256,6 +256,7 @@ description: MAD·AMV 原始资料索引：B站专栏与视频、MAD吧旧帖、
 | [AMV Japan：Animegraphy](https://amv-japan.org/column/animegraphy) | Animegraphy 形式与发展线索 | 社区整理 · 🟢 可访问 |
 | [AniPAFE 历届数据](https://anipafe.hatenablog.com/archive/category/%E9%81%8E%E5%8E%BB%E3%83%87%E3%83%BC%E3%82%BF) | 日本 AMV/MAD Festival 的历年规则与结果档案入口，可用于考证分类与活动变化 | 一手资料 · 🟢 可访问 |
 | [中川浩一：「MADムービー」にみる映像制作文化の一考察](https://kusa.repo.nii.ac.jp/record/401/files/kk200813015019.pdf) | 2007 年发表的日本研究文章，从当时的作品与制作环境观察 MAD 影像文化；年代较早，适合与同期页面交叉阅读 | 一手资料 · 🟢 可访问 |
+| [《MADの系譜（MAD動画・AMV・音MAD 50年の文化史）》](https://booth.pm/ja/items/9193525) | 社团「あにぱへ」的日文书籍（A5，216 页），2026-12-30 于 C109 发行，BOOTH 预售。书籍页称以对当年制作者的采访和留存资料为基础，分 18 章梳理约 50 年的日本 MAD 与海外 AMV，从 MAD 磁带、特摄戏仿、录像带到 Flash、YTPMV、音 MAD、Edit 与 AI MAD，附年表和系谱图 PDF。以上依据 2026-12-13 的书籍页，正文尚未核对 | 社区整理 · ⚪ 未核验 |
 
 ## 欧美与国际 AMV 资料 {#international}
 

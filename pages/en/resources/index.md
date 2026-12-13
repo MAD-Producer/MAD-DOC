@@ -256,6 +256,7 @@ At the time of verification, the [creator's space](https://space.bilibili.com/11
 | [AMV Japan: Animegraphy](https://amv-japan.org/column/animegraphy) | The animegraphy form and how it developed | Community compilation · 🟢 Accessible |
 | [AniPAFE past data](https://anipafe.hatenablog.com/archive/category/%E9%81%8E%E5%8E%BB%E3%83%87%E3%83%BC%E3%82%BF) | Archive of past rules and results for a Japanese AMV/MAD festival; useful for tracing changes in categories and events | Primary source · 🟢 Accessible |
 | [中川浩一「MADムービー」にみる映像制作文化の一考察](https://kusa.repo.nii.ac.jp/record/401/files/kk200813015019.pdf) | A 2007 Japanese research article examining MAD video culture through the works and production environment of its time; older, and best read alongside contemporaneous pages | Primary source · 🟢 Accessible |
+| [MADの系譜（MAD動画・AMV・音MAD 50年の文化史）(Genealogy of AMV/MAD)](https://booth.pm/ja/items/9193525) | A Japanese-language book (A5, 216 pages) by the circle あにぱへ, released at C109 on 2026-12-30 and available for pre-order on BOOTH. The book page says it draws on interviews with creators of the time and surviving materials, and that its 18 chapters trace about 50 years of Japanese MAD and international AMV, from MAD tapes, tokusatsu parodies, and videotapes to Flash, YTPMV, otoMAD, edits, and AI MAD, with a timeline and a genealogy-chart PDF. Based on the book page as of 2026-12-13; the text itself has not been checked | Community compilation · ⚪ Not yet checked |
 
 ## Western and International AMV Sources {#international}
 
