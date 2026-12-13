@@ -1,6 +1,15 @@
 ---
-title: Media, Distribution, and Video Platforms (Dennou Emaki Column Summaries)
+title: "Dennou Emaki: Media, Distribution, and Video Platforms"
 description: How Japanese MAD media changed—cassette tapes in the 1980s, VHS in the 1990s, DVD in the 2000s, video sites in the 2010s—plus analog capture, the author’s analysis of Niconico Douga, and reference audio levels for livestreams.
+keywords: MAD media history, MAD tapes, VHS, DVD, Niconico Douga, analog capture, Japanese MAD
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # Media, Distribution, and Video Platforms

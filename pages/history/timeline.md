@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 历史时间线
 description: MAD·AMV 的三条发展脉络：日本 MAD 从 1970 年代声音拼贴磁带到十二支团录像、Niconico；欧美 AMV 从 1982 年录像带剪辑到 AnimeMusicVideos.org；中文社区从 MAD吧到 B站 MAD 大赛。每条事件都标注可靠程度。
+keywords: MAD 历史, AMV 历史, MAD 时间线, 十二支团, Niconico, MAD吧, B站 MAD 大赛, AnimeMusicVideos.org
 ---
 
 # MAD·AMV 历史时间线

@@ -1,7 +1,9 @@
 ---
 layout: home
-title: "MAD·AMV 资料库"
-description: MAD DOC 是 MAD Producer 维护的中文 MAD·AMV 资料库：MAD 与 AMV 是什么、作品类型、历史时间线、创作工具与导出、比赛规则和来源索引，中英双语。
+title: "MAD DOC - MAD·AMV 资料库"
+titleTemplate: ":title | MAD Producer 麦德工坊"
+description: MAD DOC 是 MAD Producer 麦德工坊维护的 MAD·AMV 资料库：MAD 和 AMV 是什么、作品类型与术语、MAD 历史时间线、剪辑合成与编码导出工具、B站 MAD 比赛规范和来源索引，中英双语。
+keywords: MAD DOC, MAD Producer, 麦德工坊, MAD, AMV, MAD·AMV, MAD 是什么, AMV 是什么, MAD 剪辑, MAD 教程, MAD 比赛, B站 MAD, MAD 历史
 
 hero:
   name: "MAD DOC"
@@ -66,6 +68,32 @@ MAD DOC 主要面向以 **Bilibili** 为发布、比赛和交流中心的中国�
 - **不提供侵权资源**：只介绍合法获取素材的方法，不收录片源站和破解软件。
 
 比赛规范、AI 辅助、来源索引等时效性强的页面会在开头注明核验日期。软件、平台规则和比赛信息变化很快，使用前请对照官方最新版本。
+
+## 常见问题 {#faq}
+
+### MAD DOC 是什么？
+
+MAD DOC 是 MAD Producer 麦德工坊旗下的 MAD·AMV 文献与技术资料库，由 MAD Producer Studio 开发与维护，收录 MAD 和 AMV 的定义与分类、历史、创作工具、比赛规范和来源索引，提供中文和英文两个版本，内容按 CC BY-SA 4.0 许可公开。
+
+### MAD 是什么？
+
+MAD 源自日本同人文化，指把已有的影像、声音、图像重新选取、剪辑、合成，让它们产生新的节奏、故事、情绪或笑点的再创作。详见[MAD 和 AMV 是什么](/mad/mad)。
+
+### AMV 是什么？
+
+AMV 是 Anime Music Video 的缩写，指用一部或多部动画的画面配合一首音乐重新剪辑而成的非官方音乐视频，起源于欧美动漫展社区。
+
+### MAD 和 AMV 有什么区别？
+
+二者大面积重叠，同一部作品常常两种叫法都可以，区别主要在来源和社区，不在技术。“MAD＝静止图，AMV＝动画”“有特效的是 MAD”都是误解。中文平台常把二者合称“MAD·AMV”，Bilibili 也有同名分区。
+
+### “MAD”这个词是怎么来的？
+
+一般追溯到 1970 年代后半大阪艺术大学学生制作的声音拼贴磁带（MAD tape）；1985 年近畿大学“十二支团”的剪辑恶搞录像被视为最早的 MAD 视频。这些说法主要来自当事人回忆。“Music Anime Douga”的缩写说法没有可靠史料支持。详见[历史时间线](/history/timeline)。
+
+### 做 MAD 需要什么软件？
+
+常见的有三套组合：Adobe（Premiere Pro 剪辑＋After Effects 合成）、DaVinci Resolve 一体化，以及 Kdenlive＋Blender 的免费开源组合。具体对比见[创作工具总览](/tools/)和[软件选择](/tools/software)。
 
 ## 联系与投稿 {#contact}
 

@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 软件选择
 description: Premiere Pro、DaVinci Resolve、Final Cut Pro、Kdenlive、VEGAS、After Effects、Fusion、Blender 等剪辑与合成软件的特点、适合人群和官方入口，以及图像、音频、编码工具速查。
+keywords: MAD 剪辑软件, AMV 剪辑软件, Premiere Pro, After Effects, DaVinci Resolve, Final Cut Pro, Kdenlive, VEGAS, Blender
 ---
 
 # MAD·AMV 软件选择

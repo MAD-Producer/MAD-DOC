@@ -1,6 +1,15 @@
 ---
 title: 电脑绘卷制作委员会专栏摘要
 description: 日本 MAD 博客「電脳絵巻製作委員会」专栏 14 篇文章的中文摘要：MAD 一词的来源、1985 年十二支团第一部 MAD 视频、从磁带到 Niconico 的媒体史、MAD 分类论与著作权观点。
+keywords: 電脳絵巻製作委員会, 电脑绘卷, 日本 MAD, MAD 起源, 十二支团, MAD 史料, yuu926
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # 电脑绘卷制作委员会专栏摘要

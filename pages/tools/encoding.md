@@ -1,6 +1,14 @@
 ---
 title: 视频基础、编码与导出
 description: MAD·AMV 导出与画质的完整参考：容器与编码、色彩范围与色彩空间、帧率与隔行、码率控制与 CRF、母版与发布版、音频响度、常见画质瑕疵识别，以及交付检查清单。
+keywords: MAD 导出, AMV 导出, 视频编码, x264, CRF, 色彩空间, BT.709, 帧率, 码率, VCB-Studio
+seo:
+  isBasedOn:
+    name: VCB-Studio 公开教程
+    url: https://guides.vcb-s.com/
+    author:
+      type: Organization
+      name: VCB-Studio
 ---
 
 # 视频基础、编码与导出

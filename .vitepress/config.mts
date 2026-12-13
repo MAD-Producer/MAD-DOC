@@ -2,7 +2,9 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 import {
   createSeoHead,
   enhanceSitemapItems,
+  enrichStructuredData,
   EN_DESCRIPTION,
+  registerSidebars,
   SITE_URL,
   ZH_DESCRIPTION
 } from './seo'
@@ -200,6 +202,9 @@ const enSidebar: DefaultTheme.SidebarItem[] = [
     ]
   }
 ]
+
+// Breadcrumbs and collection-page structured data follow the sidebars.
+registerSidebars(zhSidebar, enSidebar)
 
 const zhThemeConfig: DefaultTheme.Config = {
   logo,
@@ -404,16 +409,25 @@ export default defineConfig({
     lastmodDateOnly: true,
     transformItems: enhanceSitemapItems
   },
-  transformPageData(pageData) {
+  markdown: {
+    image: {
+      // Defer off-screen images so long archive pages load faster.
+      lazyLoading: true
+    }
+  },
+  transformPageData(pageData, { siteConfig }) {
     return {
       frontmatter: {
         ...pageData.frontmatter,
         head: [
           ...(pageData.frontmatter.head ?? []),
-          ...createSeoHead(pageData)
+          ...createSeoHead(pageData, siteConfig)
         ]
       }
     }
+  },
+  transformHtml(code, _id, { page, content }) {
+    return enrichStructuredData(code, page, content)
   },
   buildEnd(siteConfig) {
     writeLlmsFiles(siteConfig)
@@ -447,6 +461,11 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', type: 'image/webp', href: '/brand/mad-producer-logo.webp' }],
-    ['meta', { name: 'theme-color', content: '#5b5bd6' }]
+    ['meta', { name: 'theme-color', content: '#5b5bd6' }],
+    ['link', { rel: 'sitemap', type: 'application/xml', title: 'Sitemap', href: '/sitemap.xml' }],
+    // Baidu: the layout is responsive, and pages must not be transcoded.
+    ['meta', { name: 'applicable-device', content: 'pc,mobile' }],
+    ['meta', { 'http-equiv': 'Cache-Control', content: 'no-transform' }],
+    ['meta', { 'http-equiv': 'Cache-Control', content: 'no-siteapp' }]
   ]
 })

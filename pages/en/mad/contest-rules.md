@@ -1,6 +1,7 @@
 ---
 title: MAD Contest and Submission Guidelines
 description: What to know before entering a Bilibili MAD·AMV contest—a ten-point pre-submission check; how major contests, ICs, themed contests, and exhibitions differ; common rules on originality and re-edits, prior publication, source material, duration and format, collaborations, and AI; judging methods and the delivery package.
+keywords: MAD contest, AMV contest, Bilibili MAD contest, MAD submission rules, contest guidelines, MEP, IC, AI rules
 ---
 
 # MAD Contest and Submission Guidelines

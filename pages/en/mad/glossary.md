@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Glossary
 description: Short definitions of common MAD·AMV terms—work types, content tags, editing and compositing techniques, audio and AI, MEP/IC and other contest terms, and Chinese community slang such as 三剪, 燃向, and 卡点.
+keywords: MAD glossary, AMV glossary, MAD terms, AMV terminology, MEP, IC, still-image M@D, MAD slang
 ---
 
 # MAD·AMV Glossary

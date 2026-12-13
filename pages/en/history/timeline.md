@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Historical Timeline
 description: Three threads of MAD·AMV history—Japanese MAD from 1970s audio collage tapes to Jūnishidan's videos and Niconico; Western AMV from 1982 VCR edits to AnimeMusicVideos.org; the Chinese community from MAD Tieba to Bilibili's MAD contests—with every event labeled for reliability.
+keywords: MAD history, AMV history, MAD timeline, Jūnishidan, Niconico, AnimeMusicVideos.org, Bilibili MAD contest
 ---
 
 # MAD·AMV Historical Timeline

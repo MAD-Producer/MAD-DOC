@@ -1,6 +1,12 @@
 ---
 title: "Beyond the Mountains, Beyond the Towers (History of MAD)"
 description: An English archive of an early community history of MAD, with its original images and appendices
+keywords: history of MAD, MAD community history, darklore, Taiwan MAD, Japanese MAD, archive
+seo:
+  author:
+    name: darklore
+  dateCreated: "2010"
+  license: false
 ---
 
 # Beyond the Mountains, Beyond the Towers (History of MAD)

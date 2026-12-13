@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Research Methods and Survey
 description: A survey plan for MAD·AMV community history and creators today—research goals, conclusions that must not be drawn directly, five sets of survey questions (background, learning, community history, careers, sustainability), interview verification, data publication and privacy rules, and a historical record template.
+keywords: MAD research, AMV research, MAD survey, community history, creator survey, oral history
 ---
 
 # Research Methods and Survey

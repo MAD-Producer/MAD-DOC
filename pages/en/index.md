@@ -1,7 +1,9 @@
 ---
 layout: home
-title: "MAD·AMV Knowledge Base"
-description: MAD DOC is a MAD·AMV knowledge base maintained by MAD Producer—what MAD and AMV are, types of works, a historical timeline, creation tools and export, contest rules, and a source index, in Chinese and English.
+title: "MAD DOC - MAD·AMV Knowledge Base"
+titleTemplate: ":title | MAD Producer"
+description: MAD DOC, by MAD Producer, is a bilingual MAD·AMV knowledge base—what MAD and AMV are, types and terms, history, editing and export tools, contest rules, and sources.
+keywords: MAD DOC, MAD Producer, MAD, AMV, MAD·AMV, anime music video, what is MAD, what is AMV, MAD video, AMV editing, MAD history
 
 hero:
   name: "MAD DOC"
@@ -66,6 +68,32 @@ Principles:
 - **No infringing resources**: pages explain lawful ways to obtain material and do not list source download sites or cracked software.
 
 Time-sensitive pages such as the contest guidelines, AI assistance, and the source index state their verification date at the top. Software, platform rules, and contest details change quickly; check the latest official versions before relying on them.
+
+## Frequently Asked Questions {#faq}
+
+### What is MAD DOC?
+
+MAD DOC is a MAD·AMV literature and technical resource from MAD Producer, developed and maintained by MAD Producer Studio. It covers definitions and types of MAD and AMV, history, creation tools, contest guidelines, and a source index, in Chinese and English, and is published under CC BY-SA 4.0.
+
+### What is MAD?
+
+MAD is a term from Japanese fan culture for work that selects, edits, and composites existing footage, sound, or images to create new rhythm, story, emotion, or humor. See [What Are MAD and AMV?](/en/mad/mad)
+
+### What is AMV?
+
+AMV stands for Anime Music Video: an unofficial music video made by re-editing footage from one or more anime to a piece of music. It grew out of Western anime-convention communities.
+
+### What is the difference between MAD and AMV?
+
+The two overlap heavily, and the same work can often be called either. The difference lies in origin and community, not technique. "MAD = still images, AMV = animation" and "effects = MAD" are both misconceptions. Chinese platforms often combine them as "MAD·AMV", which is also the name of a Bilibili category.
+
+### Where does the word "MAD" come from?
+
+It is generally traced to audio collage tapes (MAD tapes) made by students at Osaka University of Arts in the late 1970s, and the 1985 parody edit videos of Kindai University's "Jūnishidan" are regarded as the first MAD videos. These accounts rest mainly on participants' memories. There is no reliable evidence that MAD stands for "Music Anime Douga". See the [Historical Timeline](/en/history/timeline).
+
+### What software do I need to make a MAD?
+
+Three setups are common: Adobe (Premiere Pro for editing and After Effects for compositing), DaVinci Resolve as an all-in-one tool, and Kdenlive + Blender as a free and open-source option. See the [Tools Overview](/en/tools/) and [Software](/en/tools/software).
 
 ## Contact and Submissions {#contact}
 

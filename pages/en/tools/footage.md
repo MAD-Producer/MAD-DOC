@@ -1,6 +1,7 @@
 ---
 title: Source Media and Project Management
 description: Where to obtain MAD·AMV source media lawfully, what to do when MKV/HEVC/10-bit files will not import, the difference between remuxing, transcoding, and proxies, frame-rate and color pitfalls, and a project folder structure and source manifest template.
+keywords: MAD source media, AMV footage, media management, MKV, HEVC, 10-bit, proxies, transcoding, project management
 ---
 
 # Source Media and Project Management

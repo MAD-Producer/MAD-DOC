@@ -1,6 +1,15 @@
 ---
-title: Classification, Views on Creativity, and Copyright (Dennou Emaki Column Summaries)
+title: "Dennou Emaki: Classification, Creativity, and Copyright"
 description: A Japanese MAD creator’s theory—classifying MAD by cultural sphere, by type (two systems, seven categories), and by 37 editing techniques; whether MAD counts as creative work; how Japan’s non-complaint copyright change affects MAD; and the “Newtype theory” of MAD communities.
+keywords: MAD classification theory, MAD editing techniques, MAD copyright, Japanese copyright law, Japanese MAD
+seo:
+  isBasedOn:
+    type: Blog
+    name: 電脳絵巻製作委員会
+    url: https://dennouemaki.blog.jp/
+    inLanguage: ja
+    author:
+      name: yuu926
 ---
 
 # Classification, Views on Creativity, and Copyright

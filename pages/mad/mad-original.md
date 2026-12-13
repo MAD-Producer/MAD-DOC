@@ -1,6 +1,16 @@
 ---
 title: 旧版 MAD 资料（存档）
 description: MAD DOC 旧版资料存档，收录早期 MAD 定义、历史记录与分类文章，并保留原始引用和正文
+keywords: MAD 资料, MAD片, MAD 定义, MAD 历史, MAD 分类, Wuyi无疑, 存档
+seo:
+  license: false
+  isBasedOn:
+    - name: MAD片
+      url: https://zh.wikipedia.org/wiki/MAD%E7%89%87
+      inLanguage: zh
+    - name: MAD的分类
+      author:
+        name: Wuyi无疑
 ---
 
 # 旧版 MAD 资料（存档）

@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 创作工具总览
 description: 做 MAD·AMV 需要哪些软件：从素材检查、剪辑、合成、音频到导出的工作流地图，Adobe、DaVinci Resolve 和免费开源三套常用组合，以及硬件与工程归档要点。
+keywords: MAD 软件, AMV 软件, MAD 制作, MAD 剪辑, MAD 教程, After Effects, Premiere Pro, DaVinci Resolve, Blender
 ---
 
 # MAD·AMV 创作工具总览

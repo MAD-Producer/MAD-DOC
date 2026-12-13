@@ -2,6 +2,17 @@
 title: "创意阶层还是不稳定工作者：中国视频平台中的动画二次创作者"
 date: 2025-02-15
 description: 经授权发布的中文论文译文，基于 69 次半结构化访谈研究 Bilibili 动画二次创作者与创意零工劳动
+keywords: MAD 创作者, 动画二次创作者, 零工经济, 平台经济, 创意产业, Bilibili, 哔哩哔哩, 论文, 香港大学
+seo:
+  type: ScholarlyArticle
+  original: en
+  author:
+    name: 陈怀松
+    alternateName: CHEN Huaisong
+    url: https://space.bilibili.com/31268435
+  sourceOrganization: 香港大学
+  dateCreated: "2024-07"
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ---
 
 ::: warning 资料定位

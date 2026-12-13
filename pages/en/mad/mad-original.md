@@ -1,6 +1,16 @@
 ---
 title: "Legacy MAD Resources (Archive)"
 description: Archived definitions, early-history notes, and Wuyi无疑's MAD classification article
+keywords: MAD resources, MAD movie, MAD definition, MAD history, MAD classification, Wuyi无疑, archive
+seo:
+  license: false
+  isBasedOn:
+    - name: MAD片
+      url: https://zh.wikipedia.org/wiki/MAD%E7%89%87
+      inLanguage: zh
+    - name: MAD的分类
+      author:
+        name: Wuyi无疑
 ---
 
 # Legacy MAD Resources (Archive)

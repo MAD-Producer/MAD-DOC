@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV 作品类型与分类
 description: 动画系、静止系、风格系、特效系、混合系、GMV、误解系等 MAD·AMV 常见类型的区别，以及用素材、表达、技术、协作、发布五个维度描述作品的方法。
+keywords: MAD 分类, AMV 分类, 动画系, 静止系, 风格系, 特效系, GMV, 误解系, MAD 类型
 ---
 
 # MAD·AMV 作品类型与分类

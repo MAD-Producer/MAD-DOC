@@ -1,6 +1,7 @@
 ---
 title: MAD·AMV Types and Classification
 description: How anime-based, still-image, style-focused, effects, mixed-media, GMV, and story-rewrite MAD·AMV differ, and how to describe any work by five dimensions—material, purpose, technique, collaboration, and release context.
+keywords: MAD types, AMV types, MAD classification, anime-based MAD, still-image MAD, style-focused MAD, GMV, MAD genres
 ---
 
 # MAD·AMV Types and Classification

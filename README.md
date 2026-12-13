@@ -73,6 +73,33 @@ rights: 引用、本地保存和再利用条件
 - B：参与者回忆、社区整理或后续专题文章；
 - C：广泛流传但缺少原始材料，或不同来源说法不一致。
 
+### 搜索引擎元数据（SEO）
+
+每个页面的 canonical、hreflang、Open Graph／Twitter 卡片、JSON-LD 结构化数据和 sitemap 都由 `.vitepress/seo.ts` 在构建时自动生成，不需要手写 `<head>`。新增或修改页面时：
+
+- `title` 写页面主题本身，站名由模板自动追加；`description` 用一两句话概括页面独有内容，前半句最重要；
+- `keywords` 写 5—10 个读者实际会搜的词，用逗号分隔，中英文页面各写本语言的词；
+- 中英文页面放在对应路径（`pages/x.md` 与 `pages/en/x.md`），构建会自动互相标注为翻译版本；
+- 面包屑和栏目列表跟随侧边栏，新页面加进侧边栏即可；
+- 首页 `## 常见问题 {#faq}` 下的 `### 问题` 与答案会生成 FAQPage 数据，修改时保持与正文一致；
+- 正文不是 MAD Producer Studio 原创、许可不是 CC BY-SA 4.0，或是对外部资料的摘要时，在 frontmatter 的 `seo:` 中如实声明：
+
+```yaml
+seo:
+  type: ScholarlyArticle        # 默认：tools/ 下为 TechArticle，其余为 Article
+  original: en                  # 原作是英文、中文页为译文时填写
+  author:                       # 真实作者；不填则为 MAD Producer Studio
+    name: 原作者
+    url: https://作者主页
+  license: false                # 未声明许可写 false；其他许可写许可地址
+  dateCreated: "2010"           # 原作写成时间（已知时）
+  isBasedOn:                    # 摘要、转载或翻译的来源
+    name: 来源名称
+    url: https://来源地址
+```
+
+不要为了结构化数据补写页面上没有的作者、日期或事实。`npm run build` 结束时会运行 `scripts/seo-audit.mjs` 检查每个页面的元数据，未通过时构建失败。页面日期取自 Git 历史；构建平台只做浅克隆时，`prebuild` 会尝试拉取完整历史，失败则不输出日期。
+
 ## 维护路线
 
 - 继续核验 MAD 吧新手导航及二级导航中的存活旧帖；
